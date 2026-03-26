@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+scipy
+PyWavelets
+torch
+torchvision
+torchaudio
+scikit-learn
+tqdm
